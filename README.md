@@ -1,16 +1,38 @@
-## Hi there 👋
 
-<!--
-**joshipraneeth/joshipraneeth** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Joshi Praneeth 👋
 
-Here are some ideas to get you started:
+### Full-Stack Developer | Android Developer | Python & Java Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a developer passionate about building modern web applications, Android apps, interactive user interfaces, and intelligent software solutions.
+
+- 💻 Full-Stack Web Development
+- 📱 Android Application Development
+- 🐍 Python & Java Development
+- 🎨 UI/UX and Interactive Frontend Design
+- 🤖 AI & Machine Learning Applications
+- 📍 Visakhapatnam, Andhra Pradesh, India
+- 🤝 Open to Freelance Projects and Collaborations
+
+### Technologies & Skills
+
+- **Frontend:** Next.js, React, HTML, CSS, JavaScript
+- **Backend:** Python, Java, Flask
+- **Mobile:** Android Development
+- **Database:** SQL, PostgreSQL
+- **Other:** Machine Learning, REST APIs, Git, GitHub
+
+### Featured Projects
+
+- Medibridge
+- Breast Cancer Prediction System
+- Android Application
+- Isaac Steel Plants Project
+- Safeguard Project
+
+### Connect With Me
+
+- GitHub: https://github.com/joshipraneeth
+
+---
+
+*Building ideas into practical software solutions.*
