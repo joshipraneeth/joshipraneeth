@@ -23,10 +23,10 @@ I'm a developer passionate about building modern web applications, Android apps,
 
 ### Featured Projects
 
-- Medibridge
-- Breast Cancer Prediction System
+- Ani_needs
+- AI-powered learning eco-system
 - Android Application
-- Isaac Steel Plants Project
+- Steel Plants Project
 - Safeguard Project
 
 ### Connect With Me
